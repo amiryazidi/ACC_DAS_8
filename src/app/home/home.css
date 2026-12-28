@@ -1,0 +1,31 @@
+.hero {
+  background: linear-gradient(135deg, #10233f, #2563eb);
+  padding: 80px 20px !important;
+}
+
+.card {
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h4 {
+  color: #10233f;
+  margin-top: 15px;
+}
+
+.card p {
+  color: #6c757d;
+}
+
+.btn {
+  border-radius: 8px;
+}
+
+.form-control-color {
+  min-width: 60px;
+  height: 40px;
+}

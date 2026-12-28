@@ -1,0 +1,37 @@
+<p>login works!</p>
+<h1> FormControl Example</h1>
+  <label> Login</label>
+  <input class="form-control" type="text" name="login" [formControl]="login1" />
+  <label> Password</label>
+  <input class="form-control" type="password" name="password" [formControl]="pwd1" />
+  <button (click)="save()" [disabled]="login1.invalid || pwd1.invalid" class="btn btn-info" type="submit">Login</button>
+
+
+<h1> FormGroup Example</h1>
+<form [formGroup]="formLogin">
+
+  <label> Login</label>
+  <input class="form-control" type="text" name="login" formControlName="login" />
+
+  @if(formLogin.controls['login'].invalid && formLogin.controls['login'].touched) {
+   <div class="alert alert-danger">
+    @if(formLogin.controls['login'].errors?.['required']) {
+   <p > login est obligatoire </p>
+    }
+    @if(formLogin.controls['login'].errors?.['minlength']) {
+   <p> login doit avoir au moins 3 caracteres </p>
+    }
+  </div>
+  }
+
+  <label> Password</label>
+  <input class="form-control" type="password" name="password" formControlName="pwd" />
+    <label> tel</label>
+  <input class="form-control" type="text" name="tel"  formControlName="tel" />
+    <label> email</label>
+  <input class="form-control" type="email" name="email"  formControlName="email" />
+    <label> adresse</label>
+  <input class="form-control" type="text" name="adresse"  formControlName="adresse" />
+
+  <button (click)="save()" [disabled]="formLogin.invalid" class="btn btn-info" type="submit">Login</button>
+</form>

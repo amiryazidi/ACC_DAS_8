@@ -1,0 +1,78 @@
+/* Cards */
+
+.event-card {
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: white;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.event-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Header */
+
+.event-header {
+  background: linear-gradient(135deg, #172554, #2563eb);
+  color: white;
+  padding: 35px 25px;
+}
+
+.event-header small {
+  letter-spacing: 2px;
+  opacity: 0.8;
+}
+
+.event-header h3 {
+  margin-top: 15px;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+/* Body */
+
+.card-body {
+  padding: 25px;
+}
+
+.event-price {
+  color: #2563eb;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* Footer */
+
+.card-footer {
+  background-color: white;
+  border: none;
+  padding: 0 25px 25px;
+}
+
+/* Boutons */
+
+.btn {
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 500;
+}
+
+/* Recherche */
+
+.search-input {
+  border-radius: 30px;
+  padding: 15px 25px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Badge */
+
+.badge {
+  padding: 8px 14px;
+  border-radius: 20px;
+}

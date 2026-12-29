@@ -1,1 +1,94 @@
-<p>add-event works!</p>
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+
+      <h1 class="fw-bold text-center mb-4">Ajouter un événement</h1>
+
+      <form [formGroup]="formEvent" (ngSubmit)="save()">
+
+        <!-- Nom -->
+        <div class="mb-3">
+          <label class="form-label">Nom</label>
+          <input class="form-control" type="text" formControlName="name" />
+          @if (formEvent.controls['name'].invalid && formEvent.controls['name'].touched) {
+            <div class="alert alert-danger mt-2">
+              @if (formEvent.controls['name'].errors?.['required']) {
+                <p>Le nom est obligatoire</p>
+              }
+              @if (formEvent.controls['name'].errors?.['minlength']) {
+                <p>Le nom doit avoir au moins 3 caractères</p>
+              }
+            </div>
+          }
+        </div>
+
+        <!-- Description -->
+        <div class="mb-3">
+          <label class="form-label">Description</label>
+          <textarea class="form-control" rows="3" formControlName="description"></textarea>
+          @if (formEvent.controls['description'].invalid && formEvent.controls['description'].touched) {
+            <div class="alert alert-danger mt-2">
+              @if (formEvent.controls['description'].errors?.['required']) {
+                <p>La description est obligatoire</p>
+              }
+              @if (formEvent.controls['description'].errors?.['minlength']) {
+                <p>La description doit avoir au moins 10 caractères</p>
+              }
+            </div>
+          }
+        </div>
+
+        <!-- Date -->
+        <div class="mb-3">
+          <label class="form-label">Date</label>
+          <input class="form-control" type="date" formControlName="date" />
+          @if (formEvent.controls['date'].invalid && formEvent.controls['date'].touched) {
+            <div class="alert alert-danger mt-2">
+              <p>La date est obligatoire</p>
+            </div>
+          }
+        </div>
+
+        <!-- Prix -->
+        <div class="mb-3">
+          <label class="form-label">Prix (DT)</label>
+          <input class="form-control" type="number" formControlName="price" />
+          @if (formEvent.controls['price'].invalid && formEvent.controls['price'].touched) {
+            <div class="alert alert-danger mt-2">
+              @if (formEvent.controls['price'].errors?.['required']) {
+                <p>Le prix est obligatoire</p>
+              }
+              @if (formEvent.controls['price'].errors?.['min']) {
+                <p>Le prix doit être positif</p>
+              }
+            </div>
+          }
+        </div>
+
+        <!-- Nombre de places -->
+        <div class="mb-3">
+          <label class="form-label">Nombre de places</label>
+          <input class="form-control" type="number" formControlName="nbrPlace" />
+          @if (formEvent.controls['nbrPlace'].invalid && formEvent.controls['nbrPlace'].touched) {
+            <div class="alert alert-danger mt-2">
+              @if (formEvent.controls['nbrPlace'].errors?.['required']) {
+                <p>Le nombre de places est obligatoire</p>
+              }
+              @if (formEvent.controls['nbrPlace'].errors?.['min']) {
+                <p>Il faut au moins 1 place</p>
+              }
+              @if (formEvent.controls['nbrPlace'].errors?.['pattern']) {
+                <p>Le nombre de places doit être un entier</p>
+              }
+            </div>
+          }
+        </div>
+
+        <button [disabled]="formEvent.invalid" class="btn btn-info w-100" type="submit">
+          Ajouter
+        </button>
+      </form>
+
+    </div>
+  </div>
+</div>

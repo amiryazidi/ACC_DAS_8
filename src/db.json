@@ -1,0 +1,31 @@
+{
+  "events": [
+    {
+      "name": "Test",
+      "description": "testtest",
+      "location": "ariana",
+      "date": "2026-10-16",
+      "price": 500,
+      "nbPlaces": 5,
+      "id": "kIVovs3"
+    },
+    {
+      "name": "Test",
+      "description": "eeRTGT5TG",
+      "location": "test",
+      "date": "2026-10-15",
+      "price": 500,
+      "nbPlaces": 5,
+      "id": "mjZFtV0"
+    },
+    {
+      "name": "testValidation",
+      "description": "tetststtstststststs",
+      "date": "2026-12-18",
+      "price": 5,
+      "nbrPlace": 6,
+      "id": "_5a7KsHdg1I"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

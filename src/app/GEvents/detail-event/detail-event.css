@@ -1,0 +1,28 @@
+.detail-card {
+  border: none;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.detail-header {
+  background: linear-gradient(135deg, #0d6efd, #6f42c1);
+  color: #fff;
+  padding: 2rem 1.5rem;
+}
+
+.detail-header small {
+  opacity: 0.8;
+  letter-spacing: 0.1em;
+}
+
+.info-box {
+  background: #f8f9fa;
+  border-radius: 0.75rem;
+  padding: 1rem 0.5rem;
+  height: 100%;
+}
+
+.info-icon {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+}
